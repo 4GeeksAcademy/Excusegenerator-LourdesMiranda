@@ -22,7 +22,7 @@ const generateExcuse = () => {
 };
 
 const btn = document.querySelector('#btn');
-  const excuseText = document.querySelector('.alert')
+const excuseText = document.querySelector('.alert')
 
   btn.addEventListener("click", () => {
   excuseText.innerHTML = generateExcuse();
